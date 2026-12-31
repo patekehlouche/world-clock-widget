@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Clock Widget</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="widget">
+    <div class="widget-bg" aria-hidden="true"></div>
+    <div class="widget-scrim" aria-hidden="true"></div>
+
+    <div class="widget-content">
+      <header class="widget-header">
+        <div>
+          <h1>Heures du monde</h1>
+          <p id="local-summary" class="subtitle"></p>
+        </div>
+        <div class="controls">
+          <select id="city-select" aria-label="Choisir un pays"></select>
+          <button id="add-btn" type="button">+ Ajouter</button>
+        </div>
+      </header>
+
+      <section id="clock-list" class="clock-list" aria-live="polite"></section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
